@@ -27,6 +27,12 @@
   <sub>Preview of a corridor of <code>bonus/maps/map.cub</code>, rendered from the project's map and textures with a DDA raycaster.</sub>
 </div>
 
+<div align="center">
+  <img src="screenshots/walkthrough.gif" alt="Animated walk through a corridor" width="60%">
+  <br>
+  <sub>Short walkthrough of the same corridor, animated with the same technique. It is a rendered preview, not a recording of the game window.</sub>
+</div>
+
 ## Overview
 
 Cub3D turns a flat 2D map into a 3D view. For every column of the screen, the program casts a ray from the player, finds the first wall it hits, and draws a vertical strip of texture whose height depends on the distance. No 3D engine is involved: everything is computed with trigonometry and drawn pixel by pixel.
